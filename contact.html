@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact &amp; Directions | Hudson Plaza Motel</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#6b1a00",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-bright": "#fdf8f8",
+                        "on-secondary-fixed": "#3a0a00",
+                        "slate-gray": "#605E5E",
+                        "inverse-on-surface": "#f4f0ef",
+                        "outline": "#717973",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "forest-green": "#1B4332",
+                        "surface-container": "#f1edec",
+                        "on-surface-variant": "#414844",
+                        "error": "#ba1a1a",
+                        "background": "#fdf8f8",
+                        "secondary-container": "#fe7951",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#002114",
+                        "surface-variant": "#e5e2e1",
+                        "secondary-fixed": "#ffdbd1",
+                        "primary-container": "#1b4332",
+                        "inverse-primary": "#a5d0b9",
+                        "tertiary": "#262623",
+                        "warm-cream": "#FDFBF7",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#ebe7e7",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c1c8c2",
+                        "on-background": "#1c1b1b",
+                        "inverse-surface": "#313030",
+                        "on-tertiary-fixed": "#1c1c18",
+                        "tertiary-container": "#3c3c38",
+                        "brick-red": "#B94723",
+                        "secondary": "#a73a17",
+                        "surface-dim": "#ddd9d9",
+                        "surface-tint": "#3f6653",
+                        "on-tertiary-container": "#a8a6a1",
+                        "secondary-fixed-dim": "#ffb59f",
+                        "tertiary-fixed-dim": "#c9c6c1",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "on-primary-container": "#86af99",
+                        "primary": "#012d1d",
+                        "surface-container-low": "#f7f3f2",
+                        "surface": "#fdf8f8",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "on-secondary-fixed-variant": "#862300",
+                        "tertiary-fixed": "#e5e2dc",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1c1b1b",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "container-max": "1200px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["\"Source Serif 4\""],
+                        "label-bold": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["\"Source Serif 4\""],
+                        "body-lg": ["Hanken Grotesk"],
+                        "caption": ["Hanken Grotesk"],
+                        "headline-lg": ["\"Source Serif 4\""]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .nav-link-active {
+            color: #B94723;
+            border-bottom: 2px solid #B94723;
+            padding-bottom: 0.25rem;
+            font-weight: 700;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden">
+    <!-- TopNavBar -->
+    <header class="bg-surface sticky top-0 z-50">
+        <nav
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <a class="font-headline-lg text-headline-lg text-forest-green tracking-tight" href="index.html">
+                Hudson Plaza Motel
+            </a>
+            <!-- Desktop Links -->
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                    href="index.html">Home</a>
+                <a class="text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                    href="rooms.html">Rooms</a>
+                <a class="text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                    href="about.html">About</a>
+                <a class="nav-link-active font-label-bold text-label-bold" href="contact.html">Contact</a>
+                <a href="#booking-form"
+                    class="bg-forest-green text-on-primary px-6 py-2 rounded shadow-sm hover:opacity-90 active:scale-95 transition-all font-label-bold text-label-bold inline-block">
+                    Book Now
+                </a>
+            </div>
+            <!-- Mobile Menu Trigger -->
+            <button class="md:hidden text-forest-green" id="mobile-menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </nav>
+        <!-- Mobile Dropdown Navigation -->
+        <div class="hidden md:hidden bg-surface border-t border-outline-variant/20 px-margin-mobile py-4 space-y-4"
+            id="mobile-menu">
+            <a class="block text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                href="index.html">Home</a>
+            <a class="block text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                href="rooms.html">Rooms</a>
+            <a class="block text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                href="about.html">About</a>
+            <a class="block nav-link-active font-label-bold text-label-bold w-fit" href="contact.html">Contact</a>
+            <a href="#booking-form"
+                class="block text-center bg-forest-green text-on-primary px-6 py-2 rounded shadow-sm font-label-bold text-label-bold">
+                Book Now
+            </a>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[409px] min-h-[300px] flex items-center bg-forest-green overflow-hidden">
+            <div class="absolute inset-0 opacity-40">
+                <img class="w-full h-full object-cover" data-alt="Jersey City Skyline Dusk"
+                    src="images/hero-contact.png" />
+            </div>
+            <div
+                class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-white">
+                <h1 class="font-display-lg text-display-lg mb-4">Contact &amp; Directions</h1>
+                <p class="font-body-lg text-body-lg max-w-2xl opacity-90">Experience four generations of family-owned
+                    hospitality. We are conveniently located to serve your Jersey City and Bayonne travels.</p>
+            </div>
+        </section>
+        <!-- Main Content: Bento Grid Layout -->
+        <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <!-- Contact Details Card -->
+                <div class="md:col-span-4 flex flex-col gap-6">
+                    <div class="bg-warm-cream border border-slate-gray/20 p-8 rounded-lg">
+                        <h2 class="font-headline-lg text-headline-lg text-forest-green mb-6">Reach Out</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-brick-red" data-weight="fill">call</span>
+                                <div>
+                                    <p
+                                        class="font-label-bold text-label-bold uppercase tracking-wider text-slate-gray mb-1">
+                                        Phone</p>
+                                    <a class="font-body-lg text-body-lg text-forest-green font-bold"
+                                        href="tel:2018232000">201-823-2000</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-brick-red"
+                                    data-weight="fill">location_on</span>
+                                <div>
+                                    <p
+                                        class="font-label-bold text-label-bold uppercase tracking-wider text-slate-gray mb-1">
+                                        Address</p>
+                                    <p class="font-body-lg text-body-lg text-on-surface font-body-md">1234 Kennedy
+                                        Blvd,<br />Bayonne, NJ 07002</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-brick-red" data-weight="fill">mail</span>
+                                <div>
+                                    <p
+                                        class="font-label-bold text-label-bold uppercase tracking-wider text-slate-gray mb-1">
+                                        Email</p>
+                                    <a class="font-body-lg text-body-lg text-on-surface hover:text-brick-red"
+                                        href="mailto:info@hudsonplazamotel.com">info@hudsonplazamotel.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Availability Badge -->
+                    <div class="bg-brick-red text-white p-6 rounded-lg flex items-center justify-between">
+                        <div>
+                            <p class="font-label-bold text-label-bold opacity-80">Front Desk Status</p>
+                            <p class="font-headline-lg text-headline-lg">Open 24/7</p>
+                        </div>
+                        <span class="material-symbols-outlined text-4xl opacity-50">schedule</span>
+                    </div>
+                </div>
+                <!-- Contact Form Card -->
+                <div id="booking-form"
+                    class="md:col-span-8 bg-white border border-slate-gray/20 p-8 md:p-12 rounded-lg">
+                    <h2 class="font-headline-lg text-headline-lg text-forest-green mb-8">Send Us a Message</h2>
+                    <form action="#" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="font-label-bold text-label-bold text-on-surface">Name</label>
+                                <input
+                                    class="w-full bg-warm-cream border-slate-gray/30 focus:border-forest-green focus:ring-forest-green rounded-lg py-3 px-4 transition-all"
+                                    placeholder="Your Full Name" type="text" required />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="font-label-bold text-label-bold text-on-surface">Email Address</label>
+                                <input
+                                    class="w-full bg-warm-cream border-slate-gray/30 focus:border-forest-green focus:ring-forest-green rounded-lg py-3 px-4 transition-all"
+                                    placeholder="email@example.com" type="email" required />
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-bold text-label-bold text-on-surface">Message</label>
+                            <textarea
+                                class="w-full bg-warm-cream border-slate-gray/30 focus:border-forest-green focus:ring-forest-green rounded-lg py-3 px-4 transition-all"
+                                placeholder="How can we help you?" rows="5" required></textarea>
+                        </div>
+                        <button
+                            class="bg-forest-green text-on-primary px-10 py-4 rounded-lg font-label-bold text-lg hover:bg-forest-green/90 transition-colors shadow-sm active:scale-95 transition-all"
+                            type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Interactive Map Section -->
+        <section class="bg-surface-container py-section-padding">
+            <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-8 gap-4">
+                    <div>
+                        <span class="text-brick-red font-label-bold uppercase tracking-widest mb-2 block">Our
+                            Location</span>
+                        <h2 class="font-headline-lg text-headline-lg text-forest-green">Bayonne / Jersey City</h2>
+                    </div>
+                    <a class="text-forest-green font-label-bold flex items-center gap-2 hover:underline"
+                        href="https://maps.google.com/?q=1234+Kennedy+Blvd+Bayonne+NJ+07002" target="_blank">
+                        Open in Google Maps
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+                    </a>
+                </div>
+                <div
+                    class="relative w-full h-[500px] rounded-xl overflow-hidden border border-slate-gray/20 grayscale hover:grayscale-0 transition-all duration-700 shadow-xl">
+                    <img class="w-full h-full object-cover" data-location="Bayonne, New Jersey"
+                        src="images/contact-map.png" />
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                        <div class="relative">
+                            <span class="material-symbols-outlined text-brick-red text-6xl animate-bounce"
+                                style="font-variation-settings: 'FILL' 1;">location_on</span>
+                            <div
+                                class="absolute -bottom-8 left-1/2 -translate-x-1/2 bg-white px-4 py-1 rounded-full shadow-lg border border-forest-green/10 whitespace-nowrap">
+                                <p class="font-label-bold text-forest-green">Hudson Plaza Motel</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Step-by-Step Directions -->
+        <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-display-lg text-display-lg text-forest-green text-center mb-16">How to Get Here</h2>
+                <div
+                    class="space-y-12 relative before:absolute before:left-[19px] before:top-4 before:bottom-4 before:w-px before:bg-slate-gray/20">
+                    <!-- Step 1 -->
+                    <div class="relative pl-16">
+                        <div
+                            class="absolute left-0 top-0 w-10 h-10 bg-forest-green text-white rounded-full flex items-center justify-center font-bold text-lg z-10 border-4 border-surface">
+                            1</div>
+                        <h3 class="font-headline-lg text-headline-lg text-forest-green mb-3">From New Jersey Turnpike
+                            (I-95)</h3>
+                        <p class="font-body-lg text-on-surface-variant font-body-md">Take Exit 14A for Bayonne. Follow
+                            signs for Route 440 South. Take the Kennedy Blvd exit and turn left onto Kennedy Blvd. The
+                            motel will be on your right after approximately 1.5 miles.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative pl-16">
+                        <div
+                            class="absolute left-0 top-0 w-10 h-10 bg-forest-green text-white rounded-full flex items-center justify-center font-bold text-lg z-10 border-4 border-surface">
+                            2</div>
+                        <h3 class="font-headline-lg text-headline-lg text-forest-green mb-3">From Jersey City (Downtown)
+                        </h3>
+                        <p class="font-body-lg text-on-surface-variant font-body-md">Head south on Kennedy Blvd towards
+                            Bayonne. Cross the city line. We are located centrally on the main boulevard, easily
+                            accessible by car or local bus routes.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative pl-16">
+                        <div
+                            class="absolute left-0 top-0 w-10 h-10 bg-forest-green text-white rounded-full flex items-center justify-center font-bold text-lg z-10 border-4 border-surface">
+                            3</div>
+                        <h3 class="font-headline-lg text-headline-lg text-forest-green mb-3">Public Transportation</h3>
+                        <p class="font-body-lg text-on-surface-variant font-body-md">Several NJ Transit bus lines stop
+                            directly in front of the plaza. Check the current schedule for Route 81 or Route 10 for the
+                            most direct access from Journal Square.</p>
+                    </div>
+                </div>
+                <div
+                    class="mt-16 p-8 bg-surface-container-high rounded-lg flex flex-col md:flex-row items-center gap-8 border border-slate-gray/10">
+                    <img class="w-32 h-32 rounded-lg object-cover" data-alt="Vintage Key Tag"
+                        src="images/about-key.png" />
+                    <div>
+                        <h4 class="font-headline-lg text-headline-lg text-forest-green mb-2">Need Help?</h4>
+                        <p class="font-body-md text-on-surface-variant mb-4">If you get lost or need specific directions
+                            from your current location, give our front desk a call. We've been helping guests find their
+                            way since 1973.</p>
+                        <a class="text-brick-red font-bold flex items-center gap-2" href="tel:2018232000">
+                            Call 201-823-2000
+                            <span class="material-symbols-outlined">chevron_right</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container py-16">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-12">
+                <div class="max-w-sm">
+                    <div class="font-headline-lg text-headline-lg text-forest-green mb-4">Hudson Plaza Motel</div>
+                    <p class="text-on-surface-variant mb-6 font-body-md">Reliable, family-owned hospitality in the heart
+                        of the Bayonne/Jersey City area since 1973.</p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full border border-outline/20 flex items-center justify-center hover:bg-forest-green hover:text-white transition-all text-forest-green"
+                            href="tel:2018232000">
+                            <span class="material-symbols-outlined text-sm">phone</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full border border-outline/20 flex items-center justify-center hover:bg-forest-green hover:text-white transition-all text-forest-green"
+                            href="mailto:info@hudsonplazamotel.com">
+                            <span class="material-symbols-outlined text-sm">mail</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full border border-outline/20 flex items-center justify-center hover:bg-forest-green hover:text-white transition-all text-forest-green"
+                            href="contact.html">
+                            <span class="material-symbols-outlined text-sm">location_on</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+                    <div>
+                        <h5 class="font-label-bold text-label-bold text-forest-green mb-6 uppercase tracking-wider">
+                            Quick Links</h5>
+                        <ul class="space-y-4 text-on-surface-variant font-body-md">
+                            <li><a class="hover:text-brick-red transition-colors" href="index.html">Home</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="about.html">About Us</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="rooms.html">Rooms</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="contact.html">Directions</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-label-bold text-label-bold text-forest-green mb-6 uppercase tracking-wider">
+                            Policies</h5>
+                        <ul class="space-y-4 text-on-surface-variant font-body-md">
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Privacy Policy</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Terms of Service</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Accessibility</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Cancellation</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <h5 class="font-label-bold text-label-bold text-forest-green mb-6 uppercase tracking-wider">
+                            Newsletter</h5>
+                        <p class="text-caption text-on-surface-variant mb-4 font-body-md">Get seasonal offers and area
+                            updates.</p>
+                        <form class="flex"
+                            onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                            <input
+                                class="bg-surface border-outline/20 rounded-l px-4 py-2 w-full focus:ring-forest-green focus:border-forest-green font-body-md"
+                                placeholder="Email" type="email" required />
+                            <button
+                                class="bg-forest-green text-on-primary px-4 py-2 rounded-r font-label-bold">Join</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-outline/10 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant text-caption">
+                <p>© 2026 Hudson Plaza Motel. Family owned since 1973.</p>
+                <div class="flex items-center gap-4 opacity-70">
+                    <span class="material-symbols-outlined text-lg">credit_card</span>
+                    <span class="material-symbols-outlined text-lg">payments</span>
+                    <span class="material-symbols-outlined text-lg">account_balance</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FAB for Quick Booking (Contextual) -->
+    <div class="fixed bottom-8 right-8 z-50 md:hidden">
+        <a href="#booking-form"
+            class="bg-brick-red text-on-primary w-14 h-14 rounded-full shadow-lg flex items-center justify-center active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-white">calendar_month</span>
+        </a>
+    </div>
+    <script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple form interaction
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const btn = form.querySelector('button');
+                const originalText = btn.innerText;
+                btn.innerText = 'Sending...';
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    btn.innerText = 'Message Sent!';
+                    btn.classList.replace('bg-forest-green', 'bg-forest-green/70');
+                    form.reset();
+                    setTimeout(() => {
+                        btn.innerText = originalText;
+                        btn.classList.replace('bg-forest-green/70', 'bg-forest-green');
+                        btn.disabled = false;
+                    }, 3000);
+                }, 1500);
+            });
+        }
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

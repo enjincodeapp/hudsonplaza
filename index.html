@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hudson Plaza Motel | Modern Comfort Since 1973</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#6b1a00",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-bright": "#fdf8f8",
+                        "on-secondary-fixed": "#3a0a00",
+                        "slate-gray": "#605E5E",
+                        "inverse-on-surface": "#f4f0ef",
+                        "outline": "#717973",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "forest-green": "#1B4332",
+                        "surface-container": "#f1edec",
+                        "on-surface-variant": "#414844",
+                        "error": "#ba1a1a",
+                        "background": "#fdf8f8",
+                        "secondary-container": "#fe7951",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#002114",
+                        "surface-variant": "#e5e2e1",
+                        "secondary-fixed": "#ffdbd1",
+                        "primary-container": "#1b4332",
+                        "inverse-primary": "#a5d0b9",
+                        "tertiary": "#262623",
+                        "warm-cream": "#FDFBF7",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#ebe7e7",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c1c8c2",
+                        "on-background": "#1c1b1b",
+                        "inverse-surface": "#313030",
+                        "on-tertiary-fixed": "#1c1c18",
+                        "tertiary-container": "#3c3c38",
+                        "brick-red": "#B94723",
+                        "secondary": "#a73a17",
+                        "surface-dim": "#ddd9d9",
+                        "surface-tint": "#3f6653",
+                        "on-tertiary-container": "#a8a6a1",
+                        "secondary-fixed-dim": "#ffb59f",
+                        "tertiary-fixed-dim": "#c9c6c1",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "on-primary-container": "#86af99",
+                        "primary": "#012d1d",
+                        "surface-container-low": "#f7f3f2",
+                        "surface": "#fdf8f8",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "on-secondary-fixed-variant": "#862300",
+                        "tertiary-fixed": "#e5e2dc",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1c1b1b",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "container-max": "1200px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["\"Source Serif 4\""],
+                        "label-bold": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["\"Source Serif 4\""],
+                        "body-lg": ["Hanken Grotesk"],
+                        "caption": ["Hanken Grotesk"],
+                        "headline-lg": ["\"Source Serif 4\""]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fdf8f8;
+            color: #1c1b1b;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+
+        .nav-link-active {
+            color: #B94723;
+            border-bottom: 2px solid #B94723;
+            padding-bottom: 0.25rem;
+            font-weight: 700;
+        }
+
+        .bento-card {
+            background: #fdf8f8;
+            border: 1px solid rgba(96, 94, 94, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+
+<body class="font-body-md text-body-md overflow-x-hidden">
+    <!-- TopNavBar -->
+    <header class="bg-surface sticky top-0 z-50">
+        <nav
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <a class="font-headline-lg text-headline-lg text-forest-green tracking-tight" href="index.html">
+                Hudson Plaza Motel
+            </a>
+            <!-- Desktop Links -->
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="nav-link-active font-label-bold text-label-bold" href="index.html">Home</a>
+                <a class="text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                    href="rooms.html">Rooms</a>
+                <a class="text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                    href="about.html">About</a>
+                <a class="text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                    href="contact.html">Contact</a>
+                <a href="contact.html"
+                    class="bg-forest-green text-on-primary px-6 py-2 rounded shadow-sm hover:opacity-90 active:scale-95 transition-all font-label-bold text-label-bold inline-block">
+                    Book Now
+                </a>
+            </div>
+            <!-- Mobile Menu Trigger -->
+            <button class="md:hidden text-forest-green" id="mobile-menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </nav>
+        <!-- Mobile Dropdown Navigation -->
+        <div class="hidden md:hidden bg-surface border-t border-outline-variant/20 px-margin-mobile py-4 space-y-4"
+            id="mobile-menu">
+            <a class="block nav-link-active font-label-bold text-label-bold w-fit" href="index.html">Home</a>
+            <a class="block text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                href="rooms.html">Rooms</a>
+            <a class="block text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                href="about.html">About</a>
+            <a class="block text-on-surface-variant hover:text-brick-red transition-colors font-label-bold text-label-bold"
+                href="contact.html">Contact</a>
+            <a href="contact.html"
+                class="block text-center bg-forest-green text-on-primary px-6 py-2 rounded shadow-sm font-label-bold text-label-bold">
+                Book Now
+            </a>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-[80vh] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="w-full h-full bg-cover bg-center" data-alt="Motel Suite Interior"
+                    style="background-image: url('images/hero-home.png')"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-background/90 to-transparent"></div>
+            </div>
+            <div
+                class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-section-padding">
+                <div class="max-w-2xl">
+                    <span
+                        class="inline-block bg-brick-red text-on-primary px-3 py-1 rounded-full text-caption font-label-bold uppercase tracking-widest mb-6">Established
+                        1973</span>
+                    <h1 class="font-display-lg text-display-lg md:text-display-lg text-primary mb-6 leading-tight">
+                        Friendly Service, <br />Clean Comfort Since 1973.
+                    </h1>
+                    <p class="text-body-lg font-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        Family owned and operated for four generations. Experience the heritage of Hudson Plaza, where
+                        classic roadside hospitality meets modern travelers' needs.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="rooms.html"
+                            class="bg-forest-green text-on-primary px-8 py-4 rounded font-label-bold text-label-bold shadow-md hover:scale-[1.02] active:scale-95 transition-all text-center inline-block">
+                            View Our Rooms
+                        </a>
+                        <a href="about.html"
+                            class="border-2 border-forest-green text-forest-green px-8 py-4 rounded font-label-bold text-label-bold hover:bg-forest-green hover:text-white transition-all text-center inline-block">
+                            Learn Our Story
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Location Highlight (Bento Intro) -->
+        <section class="py-section-padding bg-warm-cream">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="text-center mb-16">
+                    <h2 class="font-headline-lg text-headline-lg text-forest-green mb-4">Conveniently located in
+                        Bayonne/Jersey City</h2>
+                    <p class="text-on-surface-variant max-w-2xl mx-auto">Just minutes from NYC, Liberty State Park, and
+                        Newark Airport. The perfect anchor for your North Jersey stay.</p>
+                </div>
+                <!-- Bento Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                    <!-- Major Feature -->
+                    <div class="md:col-span-8 h-96 rounded-lg overflow-hidden bento-card flex flex-col md:flex-row">
+                        <div class="w-full md:w-1/2 h-48 md:h-full">
+                            <div class="w-full h-full bg-cover bg-center" data-alt="Four Generations of Quality"
+                                style="background-image: url('images/four-generations.png')"></div>
+                        </div>
+                        <div class="p-8 flex flex-col justify-center w-full md:w-1/2">
+                            <h3 class="font-headline-lg text-headline-lg text-forest-green mb-4">Four Generations of
+                                Quality</h3>
+                            <p class="text-on-surface-variant">Since our doors first opened in 1973, we have remained
+                                family-owned. Our commitment to friendly service and budget-priced rooms is a legacy we
+                                carry with pride.</p>
+                        </div>
+                    </div>
+                    <!-- Location Mini Card -->
+                    <div class="md:col-span-4 h-96 rounded-lg overflow-hidden bento-card relative">
+                        <div class="absolute inset-0 bg-cover bg-center" data-location="Bayonne, New Jersey"
+                            style="background-image: url('images/map.png')"></div>
+                        <div class="absolute inset-0 bg-forest-green/20"></div>
+                        <div
+                            class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-forest-green to-transparent">
+                            <a href="contact.html"
+                                class="text-white font-label-bold text-label-bold flex items-center gap-2 hover:underline">
+                                <span class="material-symbols-outlined">location_on</span>
+                                Explore the Area
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Amenities Trio -->
+                    <div
+                        class="md:col-span-4 p-8 bento-card rounded-lg flex flex-col justify-center items-center text-center">
+                        <div
+                            class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center text-forest-green mb-6">
+                            <span class="material-symbols-outlined text-4xl">wifi</span>
+                        </div>
+                        <h4 class="font-headline-lg text-headline-lg mb-2">Free Wi-Fi</h4>
+                        <p class="text-on-surface-variant">High-speed fiber connectivity in every single room.</p>
+                    </div>
+                    <div
+                        class="md:col-span-4 p-8 bento-card rounded-lg flex flex-col justify-center items-center text-center">
+                        <div
+                            class="w-16 h-16 bg-secondary-fixed rounded-full flex items-center justify-center text-brick-red mb-6">
+                            <span class="material-symbols-outlined text-4xl">tv</span>
+                        </div>
+                        <h4 class="font-headline-lg text-headline-lg mb-2">Cable TV</h4>
+                        <p class="text-on-surface-variant">Premium channels and entertainment for your comfort.</p>
+                    </div>
+                    <div
+                        class="md:col-span-4 p-8 bento-card rounded-lg flex flex-col justify-center items-center text-center">
+                        <div
+                            class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center text-forest-green mb-6">
+                            <span class="material-symbols-outlined text-4xl">local_parking</span>
+                        </div>
+                        <h4 class="font-headline-lg text-headline-lg mb-2">Free Parking</h4>
+                        <p class="text-on-surface-variant">Secure, on-site parking for all our registered guests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Room Teaser Section -->
+        <section class="py-section-padding bg-surface">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div>
+                        <h2 class="font-display-lg text-display-lg text-primary mb-2">Budget Pricing, Premium Care</h2>
+                        <p class="text-on-surface-variant">Explore our range of meticulously cleaned, cozy
+                            accommodations.</p>
+                    </div>
+                    <a class="text-brick-red font-label-bold text-label-bold flex items-center gap-2 group"
+                        href="rooms.html">
+                        See All Room Types
+                        <span
+                            class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <!-- Room Card 1 -->
+                    <div class="group cursor-pointer" onclick="window.location.href='rooms.html'">
+                        <div class="aspect-[4/3] rounded-lg overflow-hidden mb-4 relative">
+                            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Single Queen Room" style="background-image: url('images/room-queen.png')">
+                            </div>
+                            <div
+                                class="absolute top-4 left-4 bg-brick-red text-white text-caption font-label-bold px-2 py-1 rounded">
+                                MOST POPULAR</div>
+                        </div>
+                        <h3 class="font-headline-lg text-headline-lg text-forest-green mb-2">Single Queen</h3>
+                        <p class="text-on-surface-variant text-body-md mb-4 font-body-md line-clamp-2">Perfect for solo
+                            travelers or couples seeking a quiet, efficient space.</p>
+                        <div class="flex justify-between items-center border-t border-outline/20 pt-4">
+                            <span class="font-label-bold text-label-bold text-slate-gray">From $99/night</span>
+                            <a href="contact.html" class="text-forest-green font-label-bold text-label-bold underline"
+                                onclick="event.stopPropagation()">Quick Book</a>
+                        </div>
+                    </div>
+                    <!-- Room Card 2 -->
+                    <div class="group cursor-pointer" onclick="window.location.href='rooms.html'">
+                        <div class="aspect-[4/3] rounded-lg overflow-hidden mb-4">
+                            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Double Full Room" style="background-image: url('images/room-double.png')">
+                            </div>
+                        </div>
+                        <h3 class="font-headline-lg text-headline-lg text-forest-green mb-2">Double Full</h3>
+                        <p class="text-on-surface-variant text-body-md mb-4 font-body-md line-clamp-2">Spacious
+                            accommodations for families or friends traveling together.</p>
+                        <div class="flex justify-between items-center border-t border-outline/20 pt-4">
+                            <span class="font-label-bold text-label-bold text-slate-gray">From $129/night</span>
+                            <a href="contact.html" class="text-forest-green font-label-bold text-label-bold underline"
+                                onclick="event.stopPropagation()">Quick Book</a>
+                        </div>
+                    </div>
+                    <!-- Room Card 3 -->
+                    <div class="group cursor-pointer" onclick="window.location.href='rooms.html'">
+                        <div class="aspect-[4/3] rounded-lg overflow-hidden mb-4">
+                            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                                data-alt="King Suite" style="background-image: url('images/room-king.png')"></div>
+                        </div>
+                        <h3 class="font-headline-lg text-headline-lg text-forest-green mb-2">King Suite</h3>
+                        <p class="text-on-surface-variant text-body-md mb-4 font-body-md line-clamp-2">Additional space
+                            and comfort for longer stays or business travel.</p>
+                        <div class="flex justify-between items-center border-t border-outline/20 pt-4">
+                            <span class="font-label-bold text-label-bold text-slate-gray">From $149/night</span>
+                            <a href="contact.html" class="text-forest-green font-label-bold text-label-bold underline"
+                                onclick="event.stopPropagation()">Quick Book</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Heritage Quote / Trust Section -->
+        <section class="bg-forest-green py-24 text-white">
+            <div class="max-w-3xl mx-auto text-center px-margin-mobile">
+                <span class="material-symbols-outlined text-5xl mb-8 text-primary-fixed-dim">family_restroom</span>
+                <blockquote class="font-headline-lg text-headline-lg mb-8 leading-relaxed italic">
+                    "Since 1973, our family has had the honor of welcoming travelers to the Hudson Plaza. We treat every
+                    guest like a neighbor, providing the clean, safe, and comfortable rest you deserve."
+                </blockquote>
+                <div class="flex items-center justify-center gap-4">
+                    <div class="w-12 h-12 rounded-full border-2 border-primary-fixed-dim bg-cover bg-center"
+                        data-alt="The Hudson Family" style="background-image: url('images/owner-headshot.png')"></div>
+                    <div class="text-left">
+                        <p class="font-label-bold text-label-bold">The Hudson Family</p>
+                        <p class="text-caption text-primary-fixed-dim">4th Generation Owners</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container py-16">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-12">
+                <div class="max-w-sm">
+                    <div class="font-headline-lg text-headline-lg text-forest-green mb-4">Hudson Plaza Motel</div>
+                    <p class="text-on-surface-variant mb-6 font-body-md">Reliable, family-owned hospitality in the heart
+                        of the Bayonne/Jersey City area since 1973.</p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full border border-outline/20 flex items-center justify-center hover:bg-forest-green hover:text-white transition-all text-forest-green"
+                            href="tel:2018232000">
+                            <span class="material-symbols-outlined text-sm">phone</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full border border-outline/20 flex items-center justify-center hover:bg-forest-green hover:text-white transition-all text-forest-green"
+                            href="mailto:info@hudsonplazamotel.com">
+                            <span class="material-symbols-outlined text-sm">mail</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full border border-outline/20 flex items-center justify-center hover:bg-forest-green hover:text-white transition-all text-forest-green"
+                            href="contact.html">
+                            <span class="material-symbols-outlined text-sm">location_on</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+                    <div>
+                        <h5 class="font-label-bold text-label-bold text-forest-green mb-6 uppercase tracking-wider">
+                            Quick Links</h5>
+                        <ul class="space-y-4 text-on-surface-variant font-body-md">
+                            <li><a class="hover:text-brick-red transition-colors" href="index.html">Home</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="about.html">About Us</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="rooms.html">Rooms</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="contact.html">Directions</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-label-bold text-label-bold text-forest-green mb-6 uppercase tracking-wider">
+                            Policies</h5>
+                        <ul class="space-y-4 text-on-surface-variant font-body-md">
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Privacy Policy</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Terms of Service</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Accessibility</a></li>
+                            <li><a class="hover:text-brick-red transition-colors" href="#">Cancellation</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <h5 class="font-label-bold text-label-bold text-forest-green mb-6 uppercase tracking-wider">
+                            Newsletter</h5>
+                        <p class="text-caption text-on-surface-variant mb-4 font-body-md">Get seasonal offers and area
+                            updates.</p>
+                        <form class="flex"
+                            onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                            <input
+                                class="bg-surface border-outline/20 rounded-l px-4 py-2 w-full focus:ring-forest-green focus:border-forest-green font-body-md"
+                                placeholder="Email" type="email" required />
+                            <button
+                                class="bg-forest-green text-on-primary px-4 py-2 rounded-r font-label-bold">Join</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-outline/10 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant text-caption">
+                <p>© 2026 Hudson Plaza Motel. Family owned since 1973.</p>
+                <div class="flex items-center gap-4 opacity-70">
+                    <span class="material-symbols-outlined text-lg">credit_card</span>
+                    <span class="material-symbols-outlined text-lg">payments</span>
+                    <span class="material-symbols-outlined text-lg">account_balance</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FAB for Quick Booking (Contextual) -->
+    <div class="fixed bottom-8 right-8 z-50 md:hidden">
+        <a href="contact.html"
+            class="bg-brick-red text-on-primary w-14 h-14 rounded-full shadow-lg flex items-center justify-center active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-white">calendar_month</span>
+        </a>
+    </div>
+    <script>
+        // Simple scroll interaction for Header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
